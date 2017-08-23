@@ -1,2 +1,4 @@
 - B L Browning and S R Browning (2016). Genotype imputation with millions of reference samples. Am J Hum Genet 98:116-126.
+- Marras, Gabriele, Attilio Rossoni, Hermann Schwarzenbacher, Stefano Biffani, Filippo Biscarini, and Ezequiel L. Nicolazzi. "zanardi: an open‐source pipeline for multiple‐species genomic analysis of SNP array data." Animal genetics 48, no. 1 (2017): 121-121.
 - Purcell, Shaun, Benjamin Neale, Kathe Todd-Brown, Lori Thomas, Manuel AR Ferreira, David Bender, Julian Maller et al. "PLINK: a tool set for whole-genome association and population-based linkage analyses." The American Journal of Human Genetics 81, no. 3 (2007): 559-575.
+- R Core Team (2017). R: A language and environment for statistical computing. R Foundation for Statistical Computing, Vienna, Austria.  URL https://www.R-project.org/.
