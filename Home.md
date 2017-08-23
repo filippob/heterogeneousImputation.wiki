@@ -4,7 +4,7 @@ This is a project led by Filippo Biscarini, Jody Edmunds and Pablo Orozco-ter We
 
 The aim is to create a workflow to measure the accuracy of imputing missing genotypes in heterogeneous populations, thereby assessing the effect of population structure on genotype imputation.
 
-- software used
+- [software used](https://github.com/filippob/heterogeneousImputation/wiki/software)
 - steps of the workflow
 - data
 - experiments
