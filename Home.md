@@ -8,4 +8,5 @@ The aim is to create a workflow to measure the accuracy of imputing missing geno
 - [steps of the workflow](https://github.com/filippob/heterogeneousImputation/wiki/Steps)
 - [data](https://github.com/filippob/heterogeneousImputation/wiki/Data)
 - [experiments](https://github.com/filippob/heterogeneousImputation/wiki/Experiments)
+- [preparatory work](https://github.com/filippob/heterogeneousImputation/wiki/Preparatory-work)
 - [results](https://github.com/filippob/heterogeneousImputation/wiki/Results)
